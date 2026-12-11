@@ -1,4 +1,4 @@
-# Mascote do Claude
+# Mascote Flutuante para Claude
 
 **Português** · [English](README.en.md)
 
