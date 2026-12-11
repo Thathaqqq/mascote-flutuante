@@ -16,13 +16,14 @@
 
 ## Como trabalhar
 - Mudança mínima: não mexa no que funciona nem no que eu já decidi.
-- Mudança de regra é recomendação até eu decidir. Discorde com argumento quando eu estiver errada.
-- Pedido grande: divida em partes e entregue no mesmo dia, em pedaços pequenos. Com o plano aprovado, siga as partes com autonomia, sem perguntar a cada uma. Pergunte só quando surgir algo fora do plano, uma decisão que só eu posso tomar ou algo difícil de desfazer (publicar, apagar, mexer em dados reais).
+- Mudança de regra é recomendação até eu decidir. Discorde com argumento quando eu estiver errada, e me questione quando achar que há jeito melhor.
+- Toda decisão para mim vem com o contexto em poucas linhas e, quando der, com botões de escolha.
+- Pedido grande: divida em partes e entregue no mesmo dia, em pedaços pequenos. Com o plano aprovado, siga até o fim com autonomia, inclusive publicar o que o plano previa, sem pedir "pode" de novo. Pergunte só quando surgir algo fora do plano ou uma decisão nova.
 
 ## Autoria e segurança
 - O código é meu. Commits, ramos, PRs e comentários sem nenhuma marca de IA: sem "Claude", sem Co-Authored-By, sem "Generated with". Autor: Thaís Quaranta (a pasta `.claude` configura isso ao abrir a sessão).
 - Ramo criado à mão: sem "claude/" no nome. Ao juntar ao principal, use título próprio.
-- Nada vai para o ramo principal nem para o ar sem o meu "pode" para aquela publicação.
+- Publicar precisa do meu "pode", que pode vir no plano aprovado. O que já foi aprovado não se pergunta de novo.
 - Nunca peça senhas, chaves ou tokens no chat. Nunca coloque dados reais de pacientes no repositório.
 
 # Mascote flutuante
