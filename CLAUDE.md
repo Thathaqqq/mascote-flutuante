@@ -13,6 +13,7 @@
 - O que não deu para conferir é dito como "não conferido". Não invente dado; separe fato de hipótese.
 - Toda mudança passa por um revisor independente, que recebe o código e não a sua conclusão. Corrija o que ele achar e revise de novo. Use revisor também onde houver dúvida.
 - No que é clínico, jurídico ou técnico de verdade, busque fontes confiáveis e cite; abra a fonte antes de usar.
+- Auditoria antes de publicar, com os revisores da pasta `.claude/agents`: `revisor-codigo` em toda mudança de código (padrão profissional, com testes); `revisor-seguranca` em tudo que toca acesso, chaves, rede, arquivos ou dado pessoal (invasão, roubo de dados); `revisor-juridico` quando toca dado pessoal, termos, texto público ou material de terceiros, sem burocracia.
 - Se achar erro em algo já entregue, avise e corrija na hora.
 
 ## Como trabalhar
