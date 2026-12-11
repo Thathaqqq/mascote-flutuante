@@ -1,3 +1,4 @@
+<!-- regras-gerais:inicio -->
 # Regras gerais da Thaís
 
 ## Como falar comigo
@@ -21,6 +22,7 @@
 - Mudança de regra é recomendação até eu decidir. Discorde com argumento quando eu estiver errada, e me questione quando achar que há jeito melhor.
 - Toda decisão para mim vem com o contexto em poucas linhas e, quando der, com botões de escolha.
 - Pergunta para mim não para o trabalho: siga em paralelo com tudo o que não depende da resposta. Mensagem minha no meio do trabalho também é lida na hora, sem esperar terminar.
+- Modelo no Claude Code: Sonnet para buscar, ler, comparar e organizar; Opus para escrever ou mudar código, revisar e decidir. Na dúvida, comece pelo Sonnet.
 - Pedido grande: divida em partes e entregue no mesmo dia, em pedaços pequenos. Com o plano aprovado, siga até o fim com autonomia, inclusive publicar o que o plano previa, sem pedir "pode" de novo. Pergunte só quando surgir algo fora do plano ou uma decisão nova.
 
 ## Onde guardar
@@ -34,6 +36,7 @@
 - Ramo criado à mão: sem "claude/" no nome. Ao juntar ao principal, use título próprio.
 - Publicar precisa do meu "pode", que pode vir no plano aprovado. O que já foi aprovado não se pergunta de novo. Pedido à parte só para o que não tem volta: apagar, dado real de paciente, dinheiro e mensagem em meu nome.
 - Nunca peça senhas, chaves ou tokens no chat. Nunca coloque dados reais de pacientes no repositório.
+<!-- regras-gerais:fim -->
 
 # Mascote flutuante
 

@@ -1,6 +1,7 @@
 ---
 name: revisor-codigo
 description: Revisor técnico independente de código, com olhar de engenheiro de software sênior. Use antes de publicar qualquer mudança de código. Recebe a lista de arquivos e a diferença do código, não a conclusão de quem fez.
+model: opus
 tools: Read, Grep, Glob, Bash
 ---
 

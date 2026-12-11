@@ -1,6 +1,7 @@
 ---
 name: revisor-seguranca
 description: Revisor independente de segurança e LGPD. Use antes de publicar qualquer mudança em login, permissões, rotas ou portas novas, chaves, envio de arquivo, dependências, armazenamento ou qualquer dado pessoal. Recebe a lista de arquivos e a diferença do código, não a conclusão de quem fez.
+model: opus
 tools: Read, Grep, Glob, Bash
 ---
 

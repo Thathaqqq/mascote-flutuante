@@ -1,6 +1,7 @@
 ---
 name: revisor-juridico
 description: Revisor jurídico leve (LGPD, termos de uso, privacidade, direitos autorais e licenças, textos públicos). Use quando a mudança tocar dado pessoal, termos, contrato, texto público ou código e material de terceiros. Recebe o texto ou a diferença, não a conclusão de quem fez.
+model: opus
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch
 ---
 

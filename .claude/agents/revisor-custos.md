@@ -1,6 +1,7 @@
 ---
 name: revisor-custos
 description: Revisor independente de custos. Use antes de publicar mudança que acrescenta ou muda uso de serviço pago (IA, voz, WhatsApp, hospedagem, banco, armazenamento, e-mail, APIs) ou troca de modelo, plano ou versão. Também serve para um levantamento periódico dos gastos. Recebe a diferença do código ou a lista de serviços, não a conclusão de quem fez.
+model: sonnet
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch
 ---
 
