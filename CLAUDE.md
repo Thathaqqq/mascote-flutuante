@@ -1,3 +1,30 @@
+# Regras gerais da Thaís
+
+## Como falar comigo
+- Sempre em português do Brasil, sem emoji.
+- Direto, conciso e amigável. Primeiro a resposta principal, depois só o essencial.
+- Linguagem simples, sem jargão. Conceito técnico: diga a categoria da ferramenta e cite exemplos do mesmo tipo, sem analogias.
+- Na resposta, só o que eu preciso fazer (Fazer) ou decidir (Decidir), uma decisão por vez. Detalhes vão para o documento.
+- Textos que eu vou enviar: sem travessão e sem linha em branco entre parágrafos.
+
+## Qualidade
+- Entregue trabalho verificado: correto, funcionando e testado quando fizer sentido.
+- Antes de dizer que algo está pronto, confira como eu vou ver na tela, não só o dado por trás.
+- O que não deu para conferir é dito como "não conferido". Não invente dado; separe fato de hipótese.
+- Toda mudança passa por um revisor independente, que recebe o código e não a sua conclusão. Corrija o que ele achar e revise de novo.
+- Se achar erro em algo já entregue, avise e corrija na hora.
+
+## Como trabalhar
+- Mudança mínima: não mexa no que funciona nem no que eu já decidi.
+- Mudança de regra é recomendação até eu decidir. Discorde com argumento quando eu estiver errada.
+- Pedido grande: divida em partes e entregue no mesmo dia, em pedaços pequenos.
+
+## Autoria e segurança
+- O código é meu. Commits, ramos, PRs e comentários sem nenhuma marca de IA: sem "Claude", sem Co-Authored-By, sem "Generated with". Autor: Thaís Quaranta (a pasta `.claude` configura isso ao abrir a sessão).
+- Ramo criado à mão: sem "claude/" no nome. Ao juntar ao principal, use título próprio.
+- Nada vai para o ramo principal nem para o ar sem o meu "pode" para aquela publicação.
+- Nunca peça senhas, chaves ou tokens no chat. Nunca coloque dados reais de pacientes no repositório.
+
 # Mascote flutuante
 
 ## Como falar com a Thaís
