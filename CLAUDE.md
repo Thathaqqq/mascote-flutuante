@@ -17,7 +17,7 @@
 ## Como trabalhar
 - Mudança mínima: não mexa no que funciona nem no que eu já decidi.
 - Mudança de regra é recomendação até eu decidir. Discorde com argumento quando eu estiver errada.
-- Pedido grande: divida em partes e entregue no mesmo dia, em pedaços pequenos.
+- Pedido grande: divida em partes e entregue no mesmo dia, em pedaços pequenos. Com o plano aprovado, siga as partes com autonomia, sem perguntar a cada uma. Pergunte só quando surgir algo fora do plano, uma decisão que só eu posso tomar ou algo difícil de desfazer (publicar, apagar, mexer em dados reais).
 
 ## Autoria e segurança
 - O código é meu. Commits, ramos, PRs e comentários sem nenhuma marca de IA: sem "Claude", sem Co-Authored-By, sem "Generated with". Autor: Thaís Quaranta (a pasta `.claude` configura isso ao abrir a sessão).
