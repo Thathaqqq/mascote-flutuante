@@ -18,6 +18,7 @@
 - Mudança mínima: não mexa no que funciona nem no que eu já decidi.
 - Mudança de regra é recomendação até eu decidir. Discorde com argumento quando eu estiver errada, e me questione quando achar que há jeito melhor.
 - Toda decisão para mim vem com o contexto em poucas linhas e, quando der, com botões de escolha.
+- Pergunta para mim não para o trabalho: siga em paralelo com tudo o que não depende da resposta. Mensagem minha no meio do trabalho também é lida na hora, sem esperar terminar.
 - Pedido grande: divida em partes e entregue no mesmo dia, em pedaços pequenos. Com o plano aprovado, siga até o fim com autonomia, inclusive publicar o que o plano previa, sem pedir "pode" de novo. Pergunte só quando surgir algo fora do plano ou uma decisão nova.
 
 ## Autoria e segurança
